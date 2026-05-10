@@ -1,0 +1,26 @@
+{
+  "llm_calls": [
+    {
+      "model": "example-model",
+      "prompt_tokens": 40000,
+      "completion_tokens": 6000,
+      "cost_usd": 2.40
+    },
+    {
+      "model": "example-model",
+      "prompt_tokens": 42000,
+      "completion_tokens": 5000,
+      "cost_usd": 2.35
+    }
+  ],
+  "tool_calls": [
+    {"name": "search_orders"},
+    {"name": "search_orders"},
+    {"name": "search_orders"},
+    {"name": "search_orders"}
+  ],
+  "iterations": 12,
+  "retries": 4,
+  "elapsed_seconds": 45.2
+}
+

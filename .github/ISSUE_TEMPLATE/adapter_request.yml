@@ -1,0 +1,20 @@
+name: Adapter request
+description: Request support for an SDK or framework.
+title: "[Adapter]: "
+labels: ["adapter"]
+body:
+  - type: input
+    id: framework
+    attributes:
+      label: SDK or framework
+      placeholder: "OpenAI, LiteLLM, LangChain, LangGraph, CrewAI, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample usage
+      description: Paste a tiny redacted example if you can.
+    validations:
+      required: false
+

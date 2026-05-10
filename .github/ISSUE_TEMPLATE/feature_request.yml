@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest a budget limit, adapter, or report format.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What runaway-agent behavior would this help stop?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should Agent Budget do?
+    validations:
+      required: true
+

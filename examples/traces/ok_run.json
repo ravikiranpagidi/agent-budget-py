@@ -1,0 +1,22 @@
+{
+  "llm_calls": [
+    {
+      "model": "example-model",
+      "prompt_tokens": 1200,
+      "completion_tokens": 240,
+      "cost_usd": 0.0031
+    }
+  ],
+  "tool_calls": [
+    {
+      "name": "search_orders"
+    },
+    {
+      "name": "search_docs"
+    }
+  ],
+  "iterations": 1,
+  "retries": 0,
+  "elapsed_seconds": 1.4
+}
+

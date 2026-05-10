@@ -1,0 +1,20 @@
+name: Bug report
+description: Report behavior that looks wrong.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the policy, recorded usage, and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: A short Python snippet or redacted trace is ideal.
+    validations:
+      required: true
+
